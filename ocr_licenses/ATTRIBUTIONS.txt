@@ -1,0 +1,52 @@
+﻿OCR 组件与模型来源 / OCR component attributions
+=================================================
+
+以下声明仅说明新增的 OCR 模型和推理运行时，不改变主程序或其他组件的许可。
+分享含这些组件的版本时，请保留本目录内的许可全文与第三方声明。
+
+1. 中文文字识别模型 / Chinese text recognition model
+----------------------------------------------------
+
+文件：ocr_models/ch_PP-OCRv4_rec_infer.onnx
+SHA-256: 48fc40f24f6d2a207a2b1091d3437eb3cc3eb6b676dc3ef9c37384005483683b
+
+模型源自 PaddleOCR 的 PP-OCRv4 识别模型，ONNX 格式由 RapidOCR 项目提供。
+此处直接提取自 rapidocr-onnxruntime 1.4.4 的 wheel，模型文件未修改。
+使用的是识别模型，不包含 RapidOCR Python 实现。
+Unmodified ONNX recognition model from the RapidOCR distribution, based on PaddleOCR.
+Wheel: rapidocr_onnxruntime-1.4.4-py3-none-any.whl
+Member: rapidocr_onnxruntime/models/ch_PP-OCRv4_rec_infer.onnx
+Wheel SHA-256: 971d7d5f223a7a808662229df1ef69893809d8457d834e6373d3854bc1782cbf
+https://pypi.org/project/rapidocr-onnxruntime/1.4.4/#files
+
+PaddleOCR — Apache License, Version 2.0
+Copyright (c) 2016 PaddlePaddle Authors. All Rights Reserved.
+随附许可全文：PaddleOCR-LICENSE.txt
+https://github.com/PaddlePaddle/PaddleOCR/blob/release/2.7/doc/doc_ch/models_list.md
+https://github.com/PaddlePaddle/PaddleOCR/blob/release/2.7/LICENSE
+
+RapidOCR — Apache License, Version 2.0
+Copyright (c) 2021 RapidOCR Authors. All rights reserved.
+Copyright (c) 2021 RapidAI. All rights reserved.
+随附许可全文：RapidOCR-LICENSE.txt
+https://github.com/RapidAI/RapidOCR
+https://github.com/RapidAI/RapidOCR/blob/v1.4.4/LICENSE
+
+2. 推理运行时 / Inference runtime
+---------------------------------
+
+ONNX Runtime 1.22.1 — MIT License
+Copyright (c) Microsoft Corporation
+
+Windows x64 发行版使用的运行时来自下列 PyPI wheel。
+Wheel: onnxruntime-1.22.1-cp312-cp312-win_amd64.whl
+Wheel SHA-256: 6a64291d57ea966a245f749eb970f4fa05a64d26672e05a83fdb5db6b7d62f87
+https://pypi.org/project/onnxruntime/1.22.1/#files
+https://github.com/microsoft/onnxruntime/tree/v1.22.1
+
+以下文件按原样保留运行时发行包中的许可和第三方声明，其中各组件适用各自条款。
+Unmodified license and third-party notices from the ONNX Runtime distribution:
+  ONNXRuntime-LICENSE.txt            ← onnxruntime/LICENSE
+  ONNXRuntime-ThirdPartyNotices.txt  ← onnxruntime/ThirdPartyNotices.txt
+https://github.com/microsoft/onnxruntime/blob/v1.22.1/LICENSE
+https://github.com/microsoft/onnxruntime/blob/v1.22.1/ThirdPartyNotices.txt

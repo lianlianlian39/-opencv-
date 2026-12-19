@@ -1,24 +1,60 @@
-# Python
-__pycache__/
-*.py[cod]
-*.pyd
+# Local configuration, credentials and device data
+*.json
+*.jsonl
+.env
+.env.*
+*.key
+*.pem
+*.pfx
+*.p12
+*.log
+*.tmp
+*.part
+*.bak
+*.local
+*.db
+*.sqlite*
+/learned_pc/
+/learned_android/
+/platform-tools/
+/screenshots/
+/logs/
+/outputs/
+/work/
+
+# Keep two empty template directories with their usage notes only
+/templates/*
+!/templates/模板放这里.txt
+/templates_android/*
+!/templates_android/安卓模板放这里.txt
+*.png
+*.jpg
+*.jpeg
+*.bmp
+*.gif
+*.webp
+
+# Python, Windows and build artifacts
 .venv/
 venv/
-
-# PyInstaller
-build/
-dist/
-*.spec.bak
-
-# App-created data and user templates
-data/
-window_image_clicker.json
-
-# IDE / OS
+__pycache__/
+*.py[cod]
+*.spec
+*.exe
+*.zip
+*.7z
+*.dll
+/build/
+/dist/
+/portable/
 .idea/
 .vscode/
-.DS_Store
+.pytest_cache/
 Thumbs.db
+Desktop.ini
+.DS_Store
 
-# Generated PyInstaller spec
-*.spec
+
+# Also preserve exclusions from the original repository
+data/
+*.spec.bak
